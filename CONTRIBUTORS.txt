@@ -1,0 +1,4 @@
+# Contributors
+- Vadim Teosyan - Author (Dell Technologies)
+- Lucas Melo - PostgreSQL/OS configuration and optimization (Intel Corporation)
+- Adil Rahman - Grafana queries (KIOXIA America, Inc.)
