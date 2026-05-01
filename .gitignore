@@ -1,0 +1,6 @@
+.env
+token.txt
+puretoken.txt
+postgres/pgdata
+*.bak
+*.old

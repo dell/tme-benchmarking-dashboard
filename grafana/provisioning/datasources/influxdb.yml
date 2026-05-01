@@ -1,0 +1,16 @@
+apiVersion: 1
+
+datasources:
+  - name: InfluxDB
+    type: influxdb
+    uid: bf54e7wedeghse
+    access: proxy
+    url: http://influxdb3-core:8181
+    database: local_system
+    basicAuth: true
+    basicAuthUser: token
+    secureJsonData:
+      basicAuthPassword: apiv3_DTo_n6MqyQMboPXSvd7yuBSGJReXwb2lfCeF75hQ_2--3_Q6GjQ58IQm1ZbWolnZW4DpOnPHzHegeay2DCc_0Q
+    jsonData:
+      version: InfluxQL
+    isDefault: true
